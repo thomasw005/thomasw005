@@ -47,7 +47,7 @@ University of Central Florida
 - B.S. in Computer Science
 - Expected Graduation: May 2027
 - GPA: 3.54/4.0
-- Dean's List (4 semesters)
+- Dean's List (4x)
 
 ## Connect
 
