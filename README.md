@@ -25,8 +25,8 @@ engineering problems.
 |---|---|---|
 | [ArtistTracker](https://github.com/thomasw005/ArtistTracker) | Full-stack application for tracking artists, events, venues, and concert expenses, backed by a REST API and a 12-table relational database. | TypeScript, React, Node.js, Express.js, PostgreSQL |
 | PsyCall | Medical resident scheduling system for the UCF/HCA Psychiatry Residency Program using maximum-flow and backtracking algorithms. | C#, Algorithms |
-| Polynomial Regression | Cubic polynomial regression implemented from scratch using batch gradient descent. | Python, NumPy |
-| [QA Bot](https://github.com/thomasw005/qabot) | Discord and Minecraft integration for automating quality assurance workflows. | Node.js, Discord API |
+| [Polynomial Regression](https://github.com/thomasw005/Polynomial-Regression) | Cubic polynomial regression implemented from scratch using batch gradient descent. | Python, NumPy |
+| [QA Bot](https://github.com/thomasw005/QA-Automation-Bot) | Discord and Minecraft integration for automating quality assurance workflows. | Node.js, Discord API |
 | [Canny Edge Detection](https://github.com/thomasw005/Canny-Edge-Detection) | Computer vision project exploring image edge detection. | Computer Vision |
 
 ## Technical Skills
